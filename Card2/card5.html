@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+        #container{
+            height: 480px;
+            width: 700px;
+            background-color: rgb(170, 101, 101);
+            margin: 40px auto 0px;
+            padding-top : 30px;
+        }
+        #card{
+            height: 430px;
+            width: 200px;
+            border-radius: 20px;
+            display: flex;
+            flex-direction: column;
+            margin: 0px auto;
+            box-shadow: 2px 2px 20px 2px rgb(75, 75, 75);
+        }
+        #image{
+            position: absolute;
+            z-index: 1;
+            margin: -25px 240px;
+        }
+        img{
+            height: 230px;
+            width: 250px;
+
+        }
+        #back{
+            width: 200px;
+            border-radius: 20px 20px 0px 0px;
+            height: 180px;
+            background-color: rgb(114, 67, 67);
+        }
+        #info{
+            height: 180px;
+            background-color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        h5{
+            color: brown;
+        }
+        h2{
+            margin-bottom: 15px;
+        }
+        #info p{
+            font-size: 11px;
+        }
+        #power{
+            height: 70px;
+            background-color: rgb(208, 17, 17);
+            border-radius: 0px 0px 20px 20px;
+            display: flex;
+            color: white;
+            justify-content: space-evenly;
+            align-items: center;
+            text-align: center;
+            
+        }
+        p, sup{
+            font-size: 10px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div id="image"><img src="./photo/archer.png" alt=""></div>
+        <div id="card">
+           
+            <div id="back"></div>
+            <div id="info">
+                <h5>LEVEL 3</h5>
+                <h2>The Archer</h2>
+                <p>The Archer is a female warrior with sharp eyes.
+                    She wears a short, light green dress, a hooded cape, a leather belt and
+                    an attached small pouch.
+                </p>
+            </div>
+            <div id="power">
+                <div>
+                    <h2>25<sup>S</sup></h2>
+                    <p>TRAINING</p>
+                </div>
+                <div>
+                    <h2>18</h2>
+                    <p>SPEED</p>
+                </div>
+                <div>
+                    <h2>300</h2>
+                    <p>COST</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

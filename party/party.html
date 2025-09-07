@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+        section{
+            background-color: white;
+            width: 500px;
+            margin: 200px auto;
+            position: relative;
+        }
+        img{
+            height: 300px;
+            width: 200px;
+        }
+        #card2{
+            position: absolute;
+            left: 0px;
+            
+        }
+        #card1{
+            position: absolute;
+            z-index: 1;
+            left: 100px;
+        }
+        
+        #card3{
+            position: absolute;
+            right: 0px;
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <div id="card1"><img src="./photo/burger1.jpg" alt=""></div>
+        <div id="card2"><img src="./photo/cold.webp" alt=""></div>
+        <div id="card3"><img src="./photo/french.png" alt=""></div>
+    </section>
+</body>
+</html>

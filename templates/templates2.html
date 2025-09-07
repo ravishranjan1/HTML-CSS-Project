@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        section{
+            height: 600px;
+            width: 1200px;
+            margin: 40px auto;
+            display: flex;
+        }
+        #text{
+            height: 100%;
+            width: 600px;
+            background-color: #F4D6C7;
+        }
+        #photo{
+            height: 100%;
+            width: 600px;
+            background-color: #F8E6DD;
+            display: grid;
+            padding: 60px;
+            gap: 5px;
+            grid-template-rows: repeat(2,auto);
+            grid-template-columns: repeat(2,auto);
+        }
+        img{
+            height: 230px;
+            
+        }
+        #text{
+            padding: 100px 40px 100px 40px;
+        }
+        h1{
+            font-family:cursive;
+            font-size: 4.0625rem;
+            font-weight: 400;
+            font-size: 3rem;
+            line-height: 1.1;
+            color: #61534c;
+        }
+        h2{
+            font-family: Oswald, sans-serif !important;
+            font-weight: 400;
+            font-size: 3rem;
+            /* line-height: 1.1; */
+            color: #F2773A;
+        }
+        p{
+            color: #61534C;
+            font-family:'Courier New', Courier, monospace;
+            font-size: 20px;
+            margin-top: 20px;
+        }
+        button{
+            background-color: #61534C;
+            height: 45px;
+            width: 170px;
+            margin: 35px 350px 0px 0px;
+            border: none;
+            color: white;
+            font-family:serif;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <div id="text">
+            <h2>About Us</h2>
+            <h1>Design Studio</h1>
+            <p>The minds of creative professionals are merged with the traditional skills of interior design to expose multidisciplinary solutions. Through collaboration, unconventional solutions arise to bring awareness and a renewed perspective of everyday spaces.</p>
+            <button>Learn More</button>
+        </div>
+        <div id="photo">
+            <div id="p1"><img src="./t2.1.png" alt=""></div>
+            <div id="p2"><img src="./t2.2.png" alt=""></div>
+            <div id="p3"><img src="./t2.3.png" alt=""></div>
+            <div id="p4"><img src="./t2.4.png" alt=""></div>
+        </div>
+    </section>
+</body>
+</html>

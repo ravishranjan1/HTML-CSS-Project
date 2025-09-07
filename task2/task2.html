@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        #gallery{
+            display: flex;
+            height: 600px;
+            width: 1400px;
+            border: 2px solid black;
+            margin: 50px auto;
+            
+        }
+        .photos{
+            height: 100%;
+            border: 2px solid black;
+            flex-grow: 1;
+            background-position: center;
+            background-size: cover;
+            transition: 1s ease all;
+        }
+        .photos:hover{
+            flex-grow: 30;
+        }
+        .photo1{
+            background-image: url(./f0.avif);
+        }
+        .photo2{
+            background-image: url(./f1.jpg);
+        }
+        .photo3{
+            background-image: url(./f2.jpg);
+        }
+        .photo4{
+            background-image: url(./f3.jpg);
+        }
+        .photo5{
+            background-image: url(./f4.jpg);
+        }
+        .photo6{
+            background-image: url(./f5.jpg);
+        }
+        .photo7{
+            background-image: url(./f6.jpg);
+        }
+        .photo8{
+            background-image: url(./f7.jpg);
+        }
+        .photo9{
+            background-image: url(./f8.jpg);
+        }
+        .photo10{
+            background-image: url(./f9.jpg);
+        }
+    </style>
+</head>
+<body>
+    <section id="gallery">
+        <div class="photos photo1"></div>
+        <div class="photos photo2"></div>
+        <div class="photos photo3"></div>
+        <div class="photos photo4"></div>
+        <div class="photos photo5"></div>
+        <div class="photos photo6"></div>
+        <div class="photos photo7"></div>
+        <div class="photos photo8"></div>
+        <div class="photos photo9"></div>
+        <div class="photos photo10"></div>
+    </section>
+</body>
+</html>

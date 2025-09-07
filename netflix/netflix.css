@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Vend+Sans:ital,wght@0,300..700;1,300..700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+::-webkit-scrollbar {
+    display: none;
+}
+
+.container {
+    height: 300px;
+    width: 90vw;
+    display: flex;
+    border: 2px solid black;
+    gap: 20px;
+    /* margin: 10px auto; */
+    padding: 0px 20px;
+    overflow-x: scroll;
+    align-items: center;
+    background-color: rgb(23, 22, 22);
+}
+
+.card {
+    height: 90%;
+    width: 200px;
+    border: 2px solid black;
+    flex-shrink: 0;
+    border-radius: 10px;
+    background-position: center;
+    background-size: cover;
+    font-size: 90px;
+    font-family: "sans sarif";
+    font-weight: 900;
+    -webkit-text-stroke: 2px white;
+    position: relative;
+}
+
+.card1 {
+    background-image: url(./photo/n1.webp);
+}
+
+.card2 {
+    background-image: url(./photo/n2.webp);
+}
+
+.card3 {
+    background-image: url(./photo/n3.webp);
+}
+
+.card4 {
+    background-image: url(./photo/n4.webp);
+}
+
+.card5 {
+    background-image: url(./photo/n5.webp);
+}
+
+.card6 {
+    background-image: url(./photo/n6.webp);
+}
+
+.card7 {
+    background-image: url(./photo/n7.webp);
+}
+
+.card8 {
+    background-image: url(./photo/n8.webp);
+}
+
+.card9 {
+    background-image: url(./photo/n9.webp);
+}
+
+.card10 {
+    background-image: url(./photo/n10.webp);
+}
+span{
+    position: absolute;
+    left: -15px;
+    bottom: 20px;
+}

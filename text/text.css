@@ -1,0 +1,102 @@
+#red:checked~div{
+    height: 200px;
+    width: 100%;
+    background-color: red;
+}
+#green:checked~div{
+    height: 200px;
+    width: 100%;
+    background-color: green;
+}
+#yellow:checked~div{
+    height: 200px;
+    width: 100%;
+    background-color: yellow;
+}
+img{
+    height: 0px;
+}
+#virat:checked~img{
+    height: 100px;
+}
+#virat1:checked~p::after{
+    content:"@gmail.com";
+}
+#virat2:checked~p::before{
+    content: "Mr. ";
+}
+#smriti:checked~img{
+    height: 100px;
+}
+#smriti1:checked~p::after{
+    content:"@gmail.com";
+}
+#smriti2:checked~p::before{
+    content: "Ms. ";
+}
+#hardik:checked~img{
+    height: 100px;
+}
+#hardik1:checked~p::after{
+    content:"@gmail.com";
+}
+#hardik2:checked~p::before{
+    content: "Mr. ";
+}
+label{
+    color: chartreuse;  
+}
+#up:checked~p{
+    text-transform: uppercase;
+}
+#lo:checked~p{
+    text-transform: lowercase;
+}
+#ca:checked~p{
+    text-transform: capitalize;
+}
+#x:checked~p{
+    text-shadow: 3px 0px 1.5px rebeccapurple;
+}
+#y:checked~p{
+    text-shadow: 0px 3px 1.5px rebeccapurple;
+}
+#xy:checked~p{
+    text-shadow: 3px 3px 1.5px rebeccapurple;
+}
+#un:checked~p{
+    text-decoration-line: underline;
+}
+#ov:checked~p{
+    text-decoration-line: overline;
+}
+#li:checked~p{
+    text-decoration-line: line-through;
+}
+#wa:checked~p{
+    text-decoration-style: wavy;
+}
+#da:checked~p{
+    text-decoration-style: dashed;
+}
+#do:checked~p{
+    text-decoration-style: double;
+}
+#ce:checked~p{
+    text-align: center;
+}
+#ri:checked~p{
+    text-align: right;
+}
+#ju:checked~p{
+    text-align: justify;
+}
+#bl:checked~p{
+    color: blue;
+}
+#ye:checked~p{
+    color: yellow;
+}
+#re:checked~p{
+    color: red;
+}

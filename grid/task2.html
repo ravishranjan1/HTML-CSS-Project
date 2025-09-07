@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        body{
+            width: fit-content;
+            margin: 100px auto;
+        }
+        div{
+            font-family: 'Courier New', Courier, monospace;
+            font-weight: 900;
+            color: white;
+            font-size: 20px;
+        }
+        section{
+            display: grid;
+            border: 2px solid black;
+            
+            grid-template-rows: 100px 250px 200px 100px;
+            grid-template-columns: 150px 250px 100px 150px 150px;
+            gap: 10px;
+        }
+        .header{
+            background-color: #51A7F9;
+            grid-area: 1/1/2/6;
+            display: flex;
+            align-items: center;
+            padding: 10px;
+        }
+        .main{
+            background-color: #6FC041;
+            grid-area: 2/2/3/4;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .side{
+            background-color: #B36AE2;
+            grid-area: 2/4/3/5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .twin1{
+            background-color: #F3901A;
+            grid-area: 3/2/4/3;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .twin2{
+            background-color: #F3901A;
+            grid-area: 3/3/4/5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .footer{
+            background-color: #0265C0;  
+            grid-area: 4/1/5/6;
+            display: flex;
+            align-items: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <div class="header">
+            .header
+        </div>
+        <div class="main">
+            .main-content
+        </div>
+        <div class="side">
+            .sidebar
+        </div>
+        <div class="twin1">
+            .twin
+        </div>
+        <div class="twin2">
+            .twin
+        </div>
+        <div class="footer">
+            .footer
+        </div>
+    </section>
+</body>
+</html>

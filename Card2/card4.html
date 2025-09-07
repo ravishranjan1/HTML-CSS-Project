@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+
+        section{
+            height: 430px;
+            width: 600px;
+            background: linear-gradient(to top left, rgb(183, 0, 255), rgb(237, 91, 71)25%);
+            margin: 30px auto;
+            padding-top: 15px;
+        }
+        #container{
+            height: 400px;
+            width: 250px;
+            border-radius: 20px;
+            background-color: white;
+            margin: 0px auto;
+            box-shadow: 1px 1px 30px 2px rgb(55, 55, 55), -1px -1px 30px 2px rgb(55, 55, 55);
+        }
+        #profile{
+            height: 130px;
+            width: 130px;
+            border-radius: 50%;
+            background-color: white;
+            padding: 10px;
+            box-shadow: 2px 2px 5px 2px rgb(160, 159, 159), -2px -2px 5px 2px rgb(160, 160, 160);
+            position: absolute;
+            z-index: 1;
+            margin: 35px 60px;
+        }
+        img{
+           height: 110px;
+           width: 110px; 
+        }
+        #back{
+            height: 100px;
+            background-image: url(./photo/ants.webp);
+            background-position: center;
+            background-size: cover;
+            border-radius: 20px 20px 0px 0px;
+        }
+        #main{
+            padding: 65px 20px 20px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            
+        }
+        p{
+            font-size: 12px;
+        }
+        #reach{
+            display: flex;
+            gap: 50px;
+            margin-top: 10px;
+            text-align: center;
+        }
+        #reach h2{
+            color: rgb(50, 50, 255);
+        }
+        button{
+            height: 40px;
+            width: 200px;
+            border: none;
+            background-color: rgb(255, 207, 35);
+            font-weight: bolder;
+            margin: 10px 0px 10px 0px;
+            border-radius: 20px;
+        }
+        button~p{
+            font-size: 14.5px;
+        }
+    </style>
+</head>
+
+<body>
+    <section>
+        <div id="container">
+            <div id="profile"><img src="./photo/girlFace.png" alt=""></div>
+            <div id="back"></div>
+            <div id="main">
+                <h2>Morgan Sweeney</h2>
+                <p>Ant Collector</p>
+                <div id="reach">
+                    <div id="follower">
+                        <h2>12</h2>
+                        <p>Followers</p>
+                    </div>
+                    <div id="following">
+                        <h2>1000</h2>
+                        <p>Following</p>
+                    </div>
+                </div>
+                <button>Follow</button>
+                <p>Morgan has collected ants since they were six years old and now has many dozen
+                    ants but none in their pants.
+                </p>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>

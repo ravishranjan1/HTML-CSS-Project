@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        #dis:checked~nav{
+            height: 300px;
+            width: 300px;
+            background-color: red;
+        }
+        #dis:checked~nav:hover{
+            background-color: green;
+        }
+        img{
+            height: 0px;
+        }
+        #on:checked ~ #checkin{
+            height: 200px;
+        }
+        #off:checked ~ #checkoff{
+            height: 200px;
+        }
+    </style>
+</head>
+<body>
+    <label for="">Display</label>
+    <input type="checkbox" id="dis">
+    <nav></nav>
+    <input type="radio" name="switch" id="on"> ON 
+    <input type="radio" name="switch" id="off"> OFF
+    <br>
+    <img src="./download.jpg" alt="" id="checkin">
+    <img src="./download (1).jpg" alt="" id="checkoff">
+</body>
+</html>
